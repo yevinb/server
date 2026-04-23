@@ -1,0 +1,14 @@
+{
+  "name": "valence-quartz-server",
+  "version": "1.0.0",
+  "description": "Backend server for Stripe payments",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.0",
+    "stripe": "^15.0.0"
+  }
+}
